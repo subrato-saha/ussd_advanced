@@ -54,6 +54,7 @@ public class USSDServiceKT extends AccessibilityService {
             List<CharSequence> res = event.getText();
             res.remove("SEND");
             res.remove("CANCEL");
+            res.remove("OK");
             response = String.join("\n", res );
         }
         if (LoginView(event) && notInputText(event)) {
